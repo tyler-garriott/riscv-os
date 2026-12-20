@@ -1,1 +1,1 @@
-# RISV-Operating-System
+# riscv-os
